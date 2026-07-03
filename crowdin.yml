@@ -1,0 +1,4 @@
+files:
+  - source: /Horizon/Localizable.xcstrings
+    translation: /Horizon/Localizable.xcstrings
+    multilingual: 1
